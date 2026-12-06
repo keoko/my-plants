@@ -1,0 +1,60 @@
+{
+  "id": "platycerium-bifurcatum",
+  "names": {
+    "latin": "Platycerium bifurcatum",
+    "ca": "Banya d'ant",
+    "es": "Cuerno de alce",
+    "en": "Staghorn fern"
+  },
+  "regionalNames": [
+    { "name": "Cuerno de ciervo", "lang": "es", "region": "Spain" },
+    { "name": "Cuerno de venado", "lang": "es", "region": "Mexico, Central America" },
+    { "name": "Chifre-de-veado", "lang": "pt", "region": "Brazil" },
+    { "name": "Elkhorn fern", "lang": "en", "region": "Australia" },
+    { "name": "Staghorn fern", "lang": "en", "region": "United States, United Kingdom" }
+  ],
+  "family": "Polypodiaceae",
+  "origin": "Eastern Australia, New Guinea and Java",
+  "description": {
+    "ca": "Falguera epífita que a la natura creix enganxada als troncs dels arbres. Té dos tipus de frondes: unes basals, rodones i planes, que s'arrapen al suport, i unes altres de llargues i ramificades com banyes, que pengen cap enfora. Se sol cultivar muntada en una fusta o en un test penjant.",
+    "es": "Helecho epífito que en la naturaleza crece pegado a los troncos de los árboles. Tiene dos tipos de frondas: unas basales, redondas y planas, que se agarran al soporte, y otras largas y ramificadas como cuernos, que cuelgan hacia fuera. Se suele cultivar montado en una tabla o en una maceta colgante.",
+    "en": "Epiphytic fern that grows on tree trunks in the wild. It has two kinds of fronds: round, flat basal fronds that clasp the support, and long, forked antler-like fronds that hang outwards. Usually grown mounted on a board or in a hanging pot."
+  },
+  "watering": {
+    "everyDays": 7,
+    "notes": {
+      "ca": "Si està muntada, submergir la base en aigua tèbia 10–15 minuts i deixar escórrer; si és en test, regar quan el substrat estigui gairebé sec. A l'hivern, cada 2–3 setmanes. Polvoritzar sovint si l'aire és sec, però sense mullar el cor de la planta.",
+      "es": "Si está montado, sumergir la base en agua tibia 10–15 minutos y dejar escurrir; si está en maceta, regar cuando el sustrato esté casi seco. En invierno, cada 2–3 semanas. Pulverizar a menudo si el aire es seco, pero sin encharcar el centro de la planta.",
+      "en": "If mounted, soak the base in lukewarm water for 10–15 minutes and let it drain; if potted, water when the mix is almost dry. In winter, every 2–3 weeks. Mist often in dry air, but don't leave water sitting in the crown."
+    }
+  },
+  "light": "bright-indirect",
+  "humidity": "high",
+  "temperature": { "minC": 5, "idealMinC": 15, "idealMaxC": 27 },
+  "toxicToPets": false,
+  "peculiarities": {
+    "ca": [
+      "Les frondes basals es tornen marrons amb el temps: és normal, protegeixen les arrels i no s'han de treure.",
+      "La pols marró sota les puntes de les banyes són espores, no una plaga.",
+      "La capa blanquinosa i vellutada de les frondes la protegeix; no s'ha de netejar.",
+      "Treu fillols a la base que es poden separar per fer plantes noves."
+    ],
+    "es": [
+      "Las frondas basales se vuelven marrones con el tiempo: es normal, protegen las raíces y no hay que quitarlas.",
+      "El polvo marrón bajo las puntas de los cuernos son esporas, no una plaga.",
+      "La capa blanquecina y aterciopelada de las frondas la protege; no hay que limpiarla.",
+      "Echa hijuelos en la base que se pueden separar para obtener plantas nuevas."
+    ],
+    "en": [
+      "The basal fronds turn brown over time: that's normal, they protect the roots and shouldn't be removed.",
+      "The brown fuzz under the antler tips is spores, not a pest.",
+      "The whitish, velvety coating on the fronds protects it; don't wipe it off.",
+      "It produces pups at the base that can be separated into new plants."
+    ]
+  },
+  "location": "",
+  "acquired": null,
+  "photos": [],
+  "createdAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z"
+}
