@@ -1,0 +1,9 @@
+{
+  "name": "my-plants",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "index": "node scripts/build-index.mjs",
+    "start": "node scripts/build-index.mjs && python3 -m http.server 8000"
+  }
+}
