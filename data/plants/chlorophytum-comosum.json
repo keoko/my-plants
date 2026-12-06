@@ -88,7 +88,9 @@
   },
   "location": "",
   "acquired": null,
-  "photos": [],
+  "photos": [
+    { "file": "photos/chlorophytum-comosum-ref.jpg", "kind": "reference", "author": "Dtarazona (derivative work: Peter coxhead)", "license": "Public domain", "licenseUrl": null, "source": "https://commons.wikimedia.org/wiki/File:Hierbabuena_0611_Revised.jpg" }
+  ],
   "createdAt": "2026-12-06T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z"
 }

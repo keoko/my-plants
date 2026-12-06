@@ -56,7 +56,9 @@
   },
   "location": "",
   "acquired": null,
-  "photos": [],
+  "photos": [
+    { "file": "photos/pachira-aquatica-ref.jpg", "kind": "reference", "author": "Dennis G. Jarvis", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0", "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Guatemala-1376.jpg" }
+  ],
   "createdAt": "2026-12-06T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z"
 }

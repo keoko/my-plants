@@ -54,7 +54,9 @@
   },
   "location": "",
   "acquired": null,
-  "photos": [],
+  "photos": [
+    { "file": "photos/platycerium-bifurcatum-ref.jpg", "kind": "reference", "author": "themaskedlapwing", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Platycerium_bifurcatum_612351086.jpg" }
+  ],
   "createdAt": "2026-12-06T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z"
 }

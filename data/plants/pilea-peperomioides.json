@@ -58,7 +58,9 @@
   },
   "location": "",
   "acquired": null,
-  "photos": [],
+  "photos": [
+    { "file": "photos/pilea-peperomioides-ref.jpg", "kind": "reference", "author": "Husky", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Chinese_money_plant.jpg" }
+  ],
   "createdAt": "2026-12-06T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z"
 }

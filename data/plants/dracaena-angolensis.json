@@ -57,7 +57,9 @@
   },
   "location": "",
   "acquired": null,
-  "photos": [],
+  "photos": [
+    { "file": "photos/dracaena-angolensis-ref.jpg", "kind": "reference", "author": "Mokkie", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Sansevieria_cylindrica_flowers_7.jpg" }
+  ],
   "createdAt": "2026-12-06T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z"
 }
