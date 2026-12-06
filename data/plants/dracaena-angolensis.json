@@ -1,0 +1,63 @@
+{
+  "id": "dracaena-angolensis",
+  "names": {
+    "latin": "Dracaena angolensis",
+    "ca": "Llança africana",
+    "es": "Lanza africana",
+    "en": "Cylindrical snake plant"
+  },
+  "synonyms": ["Sansevieria cylindrica"],
+  "regionalNames": [
+    { "name": "Sansevieria cilíndrica", "lang": "es", "region": "Spain, Latin America" },
+    { "name": "Lança-de-são-jorge", "lang": "pt", "region": "Brazil" },
+    { "name": "African spear", "lang": "en", "region": "United States" },
+    { "name": "Elephant's toothpick", "lang": "en", "region": "United States, United Kingdom" }
+  ],
+  "family": "Asparagaceae",
+  "origin": "Angola",
+  "description": {
+    "ca": "Planta suculenta de fulles cilíndriques, rígides i acabades en punta, de color verd fosc amb franges grisenques i un solc longitudinal. Les fulles surten en ventall d'un rizoma i poden superar 1 m d'alçada. Molt resistent i de creixement lent.",
+    "es": "Planta suculenta de hojas cilíndricas, rígidas y terminadas en punta, de color verde oscuro con franjas grisáceas y un surco longitudinal. Las hojas salen en abanico de un rizoma y pueden superar 1 m de altura. Muy resistente y de crecimiento lento.",
+    "en": "Succulent with stiff, pointed, cylindrical leaves, dark green with greyish bands and a groove along their length. The leaves fan out from a rhizome and can exceed 1 m tall. Very tough and slow-growing."
+  },
+  "watering": {
+    "everyDays": 14,
+    "notes": {
+      "ca": "Regar només quan el substrat estigui completament sec, cada 2–3 setmanes. A l'hivern, un cop al mes o menys. Necessita un substrat que dreni molt bé; l'excés d'aigua en podreix la base.",
+      "es": "Regar solo cuando el sustrato esté completamente seco, cada 2–3 semanas. En invierno, una vez al mes o menos. Necesita un sustrato con muy buen drenaje; el exceso de agua pudre la base.",
+      "en": "Water only when the soil is completely dry, every 2–3 weeks. In winter, once a month or less. Needs very free-draining soil; excess water rots the base."
+    }
+  },
+  "light": "bright-indirect",
+  "humidity": "low",
+  "temperature": { "minC": 10, "idealMinC": 18, "idealMaxC": 29 },
+  "toxicToPets": true,
+  "peculiarities": {
+    "ca": [
+      "Abans es classificava com a Sansevieria cylindrica; des del 2018 s'inclou dins el gènere Dracaena.",
+      "Sovint es ven amb les fulles joves trenades; les fulles noves que surtin ja no ho estaran.",
+      "Tolera poca llum i també una mica de sol directe.",
+      "Es multiplica per divisió del rizoma o per esqueixos de fulla.",
+      "Lleugerament tòxica per a gats i gossos (saponines)."
+    ],
+    "es": [
+      "Antes se clasificaba como Sansevieria cylindrica; desde 2018 se incluye en el género Dracaena.",
+      "A menudo se vende con las hojas jóvenes trenzadas; las hojas nuevas que salgan ya no lo estarán.",
+      "Tolera poca luz y también algo de sol directo.",
+      "Se multiplica por división del rizoma o por esquejes de hoja.",
+      "Ligeramente tóxica para gatos y perros (saponinas)."
+    ],
+    "en": [
+      "Formerly classified as Sansevieria cylindrica; since 2018 it is included in the genus Dracaena.",
+      "Often sold with its young leaves braided; new leaves won't be braided.",
+      "Tolerates low light and also some direct sun.",
+      "Propagates by dividing the rhizome or by leaf cuttings.",
+      "Mildly toxic to cats and dogs (saponins)."
+    ]
+  },
+  "location": "",
+  "acquired": null,
+  "photos": [],
+  "createdAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z"
+}
