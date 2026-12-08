@@ -21,7 +21,7 @@ acquired: null
 photos:
   - { file: photos/chlorophytum-comosum-ref.jpg, kind: reference, author: "Dtarazona (derivative work: Peter coxhead)", license: Public domain, licenseUrl: null, source: "https://commons.wikimedia.org/wiki/File:Hierbabuena_0611_Revised.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Chlorophytum comosum
@@ -39,6 +39,7 @@ Regar quan la meitat superior del substrat estigui seca. A l'hivern, cada 10–1
 
 ### Peculiaritats
 
+- En castellà li diuen malamadre perquè sembla que "faci fora" els fills: les plantetes filles pengen a l'extrem de tiges llargues (estolons), lluny de la mare, fins que arrelen pel seu compte. En realitat les alimenta a través de l'estoló fins que es poden valer soles. A Mèxic, en canvi, en diuen lazo de amor.
 - Molt fàcil de multiplicar: les plantetes filles arrelen en aigua o directament en terra.
 - Les arrels carnoses emmagatzemen aigua, així que aguanta bé si t'oblides de regar.
 - Les puntes marrons solen indicar sals o clor a l'aigua, o aire massa sec.
@@ -54,6 +55,7 @@ Regar cuando la mitad superior del sustrato esté seca. En invierno, cada 10–1
 
 ### Peculiaridades
 
+- Se llama malamadre porque parece que "echa de casa" a sus hijos: los hijuelos cuelgan en la punta de tallos largos (estolones), lejos de la madre, hasta que enraízan por su cuenta. En realidad los alimenta a través del estolón hasta que pueden valerse por sí mismos. En México, en cambio, la llaman lazo de amor.
 - Muy fácil de multiplicar: los hijuelos enraízan en agua o directamente en tierra.
 - Las raíces carnosas almacenan agua, así que aguanta bien si te olvidas de regar.
 - Las puntas marrones suelen indicar sales o cloro en el agua, o aire demasiado seco.
@@ -69,6 +71,7 @@ Water when the top half of the soil is dry. In winter, every 10–14 days. Prefe
 
 ### Peculiarities
 
+- In Spanish it's called malamadre ("bad mother") because it seems to push its babies away: the plantlets hang at the end of long runners, far from the mother, until they root on their own. In fact it feeds them through the runner until they're independent. In Mexico, by contrast, it's called lazo de amor ("bond of love").
 - Very easy to propagate: the plantlets root in water or straight in soil.
 - Fleshy roots store water, so it forgives missed waterings.
 - Brown tips usually mean salts or chlorine in the water, or very dry air.
