@@ -19,15 +19,15 @@ toxicToPets: false
 location: ""
 acquired: null
 photos:
-  - { file: photos/pachira-aquatica-ref.jpg, kind: reference, author: Dennis G. Jarvis, license: CC BY-SA 2.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0", source: "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Guatemala-1376.jpg" }
+  - { file: photos/pachira-aquatica-ref.jpg, kind: reference, author: DC, license: CC BY 2.5, licenseUrl: "https://creativecommons.org/licenses/by/2.5", source: "https://commons.wikimedia.org/wiki/File:Pachira_aquatica_france.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Pachira aquatica
 
 ![Pachira aquatica](../../photos/pachira-aquatica-ref.jpg)
-<sub>Photo: [Dennis G. Jarvis](https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Guatemala-1376.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)</sub>
+<sub>Photo: [DC](https://commons.wikimedia.org/wiki/File:Pachira_aquatica_france.jpg) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)</sub>
 
 ## Català
 
