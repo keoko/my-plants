@@ -115,6 +115,13 @@ figcaption { font-size: .8rem; color: var(--muted); margin-top: 6px; }
 .wish { background: var(--surface); border: 1px dashed var(--accent); border-radius: var(--radius); padding: 16px 18px; }
 .wish h2 { margin: 0; font-size: 1.15rem; }
 
+.site-footer {
+  max-width: 1100px; margin: 24px auto 0; padding: 16px 16px 32px;
+  border-top: 1px solid var(--border);
+  color: var(--muted); font-size: .85rem; text-align: center;
+}
+.site-footer p { margin: 0 auto; max-width: 70ch; }
+
 @media (max-width: 720px) {
   .detail-grid { grid-template-columns: 1fr; }
   .detail-head h1 { font-size: 1.6rem; }

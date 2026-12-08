@@ -13,6 +13,7 @@ const T = {
     tempRange: (t) => `Ideal ${t.idealMinC}–${t.idealMaxC} °C · mínim ${t.minC} °C`,
     back: '← Totes les plantes', notFound: 'No s\'ha trobat aquesta planta.', loadError: 'No s\'han pogut carregar les dades.',
     photo: 'Foto', prebonsai: 'Prebonsai', emptyWishlist: 'La llista de desitjos és buida.',
+    disclaimer: 'Textos escrits amb l\'ajuda d\'una IA (Claude) i no contrastats amb fonts: poden contenir errors, sobretot pel que fa a la toxicitat. Fotos de Wikimedia Commons, amb el crèdit dels seus autors.',
     lightV: { 'bright-indirect': 'Llum indirecta intensa', 'bright-direct': 'Sol directe' },
     humidityV: { low: 'Baixa', medium: 'Mitjana', 'medium-high': 'Mitjana-alta', high: 'Alta' },
   },
@@ -27,6 +28,7 @@ const T = {
     tempRange: (t) => `Ideal ${t.idealMinC}–${t.idealMaxC} °C · mínimo ${t.minC} °C`,
     back: '← Todas las plantas', notFound: 'No se ha encontrado esta planta.', loadError: 'No se han podido cargar los datos.',
     photo: 'Foto', prebonsai: 'Prebonsái', emptyWishlist: 'La lista de deseos está vacía.',
+    disclaimer: 'Textos escritos con la ayuda de una IA (Claude) y no contrastados con fuentes: pueden contener errores, sobre todo en lo referente a la toxicidad. Fotos de Wikimedia Commons, con el crédito de sus autores.',
     lightV: { 'bright-indirect': 'Luz indirecta brillante', 'bright-direct': 'Sol directo' },
     humidityV: { low: 'Baja', medium: 'Media', 'medium-high': 'Media-alta', high: 'Alta' },
   },
@@ -41,6 +43,7 @@ const T = {
     tempRange: (t) => `Ideal ${t.idealMinC}–${t.idealMaxC} °C · min ${t.minC} °C`,
     back: '← All plants', notFound: 'Plant not found.', loadError: 'Could not load the data.',
     photo: 'Photo', prebonsai: 'Prebonsai', emptyWishlist: 'The wishlist is empty.',
+    disclaimer: 'Texts written with the help of AI (Claude) and not checked against sources: they may contain errors, especially about toxicity. Photos from Wikimedia Commons, credited to their authors.',
     lightV: { 'bright-indirect': 'Bright indirect light', 'bright-direct': 'Direct sun' },
     humidityV: { low: 'Low', medium: 'Medium', 'medium-high': 'Medium-high', high: 'High' },
   },
@@ -300,6 +303,7 @@ function applyLang() {
   document.getElementById('nav-plants').textContent = t().plants;
   document.getElementById('nav-wishlist').textContent = t().wishlist;
   document.title = t().title;
+  document.getElementById('disclaimer').textContent = t().disclaimer;
   document.getElementById('lang').value = state.lang;
 }
 
