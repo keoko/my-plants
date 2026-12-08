@@ -22,7 +22,7 @@ acquired: null
 photos:
   - { file: photos/monstera-deliciosa-ref.jpg, kind: reference, author: Raul654, license: CC BY-SA 3.0, licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Monstera deliciosa
@@ -40,6 +40,7 @@ Regar quan els 3–5 cm superiors del substrat estiguin secs. A l'hivern, cada 1
 
 ### Peculiaritats
 
+- Es diu costella d'Adam perquè els talls profunds de les fulles adultes deixen tires paral·leles i corbades que recorden unes costelles, en referència a la costella d'Adam del Gènesi. Monstera ve del llatí monstrum (prodigi), per les fulles foradades; deliciosa, pel fruit comestible; l'anglès Swiss cheese plant, pels forats com d'un formatge emmental; i a Mèxic en diuen balazo o hoja rota, com si les fulles estiguessin travessades per trets.
 - Les fulles joves surten senceres; les fenestracions apareixen amb l'edat i amb bona llum.
 - Fa arrels aèries: es poden guiar cap al tutor o al substrat, no cal tallar-les.
 - Tòxica per a gats i gossos (oxalat de calci).
@@ -55,6 +56,7 @@ Regar cuando los 3–5 cm superiores del sustrato estén secos. En invierno, cad
 
 ### Peculiaridades
 
+- Se llama costilla de Adán porque los cortes profundos de las hojas adultas dejan tiras paralelas y curvadas que recuerdan unas costillas, en referencia a la costilla de Adán del Génesis. Monstera viene del latín monstrum (prodigio), por las hojas agujereadas; deliciosa, por el fruto comestible; el inglés Swiss cheese plant, por los agujeros como de queso emmental; y en México la llaman balazo u hoja rota, como si las hojas estuvieran atravesadas por disparos.
 - Las hojas jóvenes salen enteras; las fenestraciones aparecen con la edad y con buena luz.
 - Produce raíces aéreas: se pueden guiar hacia el tutor o el sustrato, no hace falta cortarlas.
 - Tóxica para gatos y perros (oxalato de calcio).
@@ -70,6 +72,7 @@ Water when the top 3–5 cm of soil is dry. In winter, every 10–14 days. Never
 
 ### Peculiarities
 
+- In Spanish and Catalan it's called Adam's rib because the deep cuts in mature leaves leave parallel, curved strips that look like ribs, a reference to Adam's rib in Genesis. Monstera comes from the Latin monstrum (marvel), for the holed leaves; deliciosa, for the edible fruit; Swiss cheese plant, for the holes like an Emmental cheese; and in Mexico it's called balazo ("gunshot") or hoja rota ("torn leaf"), as if the leaves had been shot through.
 - Young leaves come out whole; fenestrations appear with age and good light.
 - Grows aerial roots: guide them to the pole or into the soil, no need to cut them.
 - Toxic to cats and dogs (calcium oxalate).
