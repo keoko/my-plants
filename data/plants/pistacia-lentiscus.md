@@ -17,15 +17,15 @@ toxicToPets: null
 location: ""
 acquired: null
 photos:
-  - { file: photos/pistacia-lentiscus-ref.jpg, kind: reference, author: McKaby, license: CC0, licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en", source: "https://commons.wikimedia.org/wiki/File:Japanese_garden_Pistacia_Lentiscus_Bonsai_in_Planetanya.jpg" }
+  - { file: photos/pistacia-lentiscus-ref.jpg, kind: reference, author: McKaby, license: CC0 (cropped), licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en", source: "https://commons.wikimedia.org/wiki/File:Japanese_garden_Pistacia_Lentiscus_Bonsai_in_Planetanya.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Pistacia lentiscus
 
 ![Pistacia lentiscus](../../photos/pistacia-lentiscus-ref.jpg)
-<sub>Photo: [McKaby](https://commons.wikimedia.org/wiki/File:Japanese_garden_Pistacia_Lentiscus_Bonsai_in_Planetanya.jpg) · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)</sub>
+<sub>Photo: [McKaby](https://commons.wikimedia.org/wiki/File:Japanese_garden_Pistacia_Lentiscus_Bonsai_in_Planetanya.jpg) · [CC0 (cropped)](http://creativecommons.org/publicdomain/zero/1.0/deed.en)</sub>
 
 ## Català
 
