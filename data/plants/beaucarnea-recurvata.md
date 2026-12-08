@@ -21,7 +21,7 @@ acquired: null
 photos:
   - { file: photos/beaucarnea-recurvata-ref.jpg, kind: reference, author: Forest and Kim Starr, license: CC BY 3.0 US, licenseUrl: "https://creativecommons.org/licenses/by/3.0/us/deed.en", source: "https://commons.wikimedia.org/wiki/File:Starr-070906-8683-Beaucarnea_recurvata-in_pot-Kula_Ace_Hardware_and_Nursery-Maui_(24264927063).jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Beaucarnea recurvata
@@ -39,6 +39,7 @@ Regar a fons només quan el substrat estigui completament sec, cada 2–3 setman
 
 ### Peculiaritats
 
+- Es diu peu d'elefant per la base del tronc, ampla, grisa i arrugada com la pota d'un elefant; en anglès, ponytail palm (palmera cua de cavall), pel plomall de fulles penjants. Beaucarnea honora Jean-Baptiste Beaucarne, un col·leccionista belga de plantes del segle XIX, i recurvata fa referència a les fulles corbades cap avall. A Mèxic també en diuen palma culona, pel mateix engruiximent de la base.
 - Tot i el nom anglès, no és una palmera: és parenta de les iuques i les agaves.
 - Agraeix el sol directe i molta llum; en llocs foscos s'allarga i perd vigor.
 - Les puntes de les fulles s'assequen amb facilitat; és normal i es poden retallar.
@@ -55,6 +56,7 @@ Regar a fondo solo cuando el sustrato esté completamente seco, cada 2–3 seman
 
 ### Peculiaridades
 
+- Se llama pata de elefante por la base del tronco, ancha, gris y arrugada como la pata de un elefante; en inglés, ponytail palm (palmera cola de caballo), por el penacho de hojas colgantes. Beaucarnea honra a Jean-Baptiste Beaucarne, un coleccionista belga de plantas del siglo XIX, y recurvata alude a las hojas curvadas hacia abajo. En México también la llaman palma culona, por el mismo engrosamiento de la base.
 - Pese al nombre inglés, no es una palmera: es pariente de las yucas y los agaves.
 - Agradece el sol directo y mucha luz; en lugares oscuros se alarga y pierde vigor.
 - Las puntas de las hojas se secan con facilidad; es normal y se pueden recortar.
@@ -71,6 +73,7 @@ Water deeply only when the soil is completely dry, every 2–3 weeks. In winter,
 
 ### Peculiarities
 
+- In Spanish it's called pata de elefante ("elephant's foot") for its wide, grey, wrinkled trunk base; in English, ponytail palm, for its tuft of drooping leaves. Beaucarnea honours Jean-Baptiste Beaucarne, a 19th-century Belgian plant collector, and recurvata refers to the leaves curving downwards. In Mexico it's also called palma culona ("big-bottomed palm") for the same swollen base.
 - Despite the English name, it isn't a palm: it's related to yuccas and agaves.
 - Loves direct sun and plenty of light; in dark spots it stretches and weakens.
 - Leaf tips dry out easily; that's normal and they can be trimmed.

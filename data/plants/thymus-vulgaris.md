@@ -20,7 +20,7 @@ acquired: null
 photos:
   - { file: photos/thymus-vulgaris-ref.jpg, kind: reference, author: Henry Brisse, license: CC BY-SA 3.0, licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris1.JPG" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Thymus vulgaris
@@ -38,6 +38,7 @@ Regar només quan el substrat estigui sec. En test a l'estiu, cada 7–10 dies; 
 
 ### Peculiaritats
 
+- El nom científic Thymus, el castellà tomillo i l'anglès thyme vénen del grec thymon, probablement de thyein, "cremar com a ofrena", perquè es cremava com a encens als temples. Vulgaris vol dir "comú" en llatí, pel molt estesa que està.
 - Com més sol i menys aigua, més aromàtica és.
 - Retallar-la després de la floració perquè no es faci llenyosa, però sense tallar la fusta vella, que no rebrota.
 - Les flors atrauen moltes abelles.
@@ -54,6 +55,7 @@ Regar solo cuando el sustrato esté seco. En maceta en verano, cada 7–10 días
 
 ### Peculiaridades
 
+- Tomillo viene del latín thymum, y este del griego thymon, probablemente de thyein, "quemar como ofrenda", porque se quemaba como incienso en los templos. Vulgaris significa "común" en latín, por lo extendido que está.
 - Cuanto más sol y menos agua, más aromático es.
 - Recortarlo después de la floración para que no se vuelva leñoso, pero sin cortar la madera vieja, que no rebrota.
 - Las flores atraen muchas abejas.
@@ -70,6 +72,7 @@ Water only when the soil is dry. In a pot in summer, every 7–10 days; in winte
 
 ### Peculiarities
 
+- Thyme comes via Latin from the Greek thymon, probably from thyein, "to burn as an offering", because it was burnt as incense in temples. Vulgaris is Latin for "common", as it's so widespread.
 - The more sun and the less water, the more aromatic it gets.
 - Trim it after flowering to stop it getting woody, but don't cut into old wood, which won't resprout.
 - The flowers attract lots of bees.

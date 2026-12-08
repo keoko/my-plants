@@ -18,7 +18,7 @@ acquired: null
 photos:
   - { file: photos/fragaria-ananassa-ref.jpg, kind: reference, author: Kolforn, license: CC BY-SA 4.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:-2020-06-06_Strawberry_plant_with_fruit,_(Fragaria_%C3%97_ananassa),_Trimingham.JPG" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Fragaria × ananassa
@@ -36,6 +36,7 @@ Mantenir el substrat sempre humit, sobretot en floració i fructificació. En te
 
 ### Peculiaritats
 
+- Fragaria ve del llatí fraga, emparentat amb fragrare, "fer bona olor", pel seu aroma (d'aquí també el castellà fresa, a través del francès fraise). Ananassa vol dir "com la pinya" (ananàs), perquè quan es va crear l'híbrid a França la seva olor i el seu gust recordaven la pinya. A Sud-amèrica en diuen frutilla, "fruiteta", i l'anglès strawberry té un origen dubtós: potser pels estolons "escampats" (strewn) o per la palla (straw) on es cultiva.
 - Treure els estolons perquè la planta concentri l'energia en els fruits, o deixar-los arrelar en un test per tenir plantes noves.
 - Les plantes produeixen menys amb els anys; convé renovar-les cada 2–3 anys amb els estolons.
 - Un encoixinat de palla manté els fruits nets i secs, lluny de la terra.
@@ -52,6 +53,7 @@ Mantener el sustrato siempre húmedo, sobre todo en floración y fructificación
 
 ### Peculiaridades
 
+- Fresa viene del francés fraise, y este del latín fraga, emparentado con fragrare, "oler bien", por su aroma (de ahí Fragaria). Ananassa significa "como la piña" (ananás), porque al crearse el híbrido en Francia su olor y su sabor recordaban a la piña. En Sudamérica se dice frutilla, "frutita", y el inglés strawberry tiene un origen dudoso: quizás por los estolones "esparcidos" (strewn) o por la paja (straw) sobre la que se cultiva.
 - Quitar los estolones para que la planta concentre la energía en los frutos, o dejarlos enraizar en una maceta para tener plantas nuevas.
 - Las plantas producen menos con los años; conviene renovarlas cada 2–3 años con los estolones.
 - Un acolchado de paja mantiene los frutos limpios y secos, lejos de la tierra.
@@ -68,6 +70,7 @@ Keep the soil consistently moist, especially while flowering and fruiting. In a 
 
 ### Peculiarities
 
+- Fragaria comes from the Latin fraga, related to fragrare, "to smell sweet", for its scent (hence also the French fraise and Spanish fresa). Ananassa means "like the pineapple" (ananas), because when the hybrid arose in France its smell and taste recalled pineapple. In South America it's called frutilla, "little fruit", and the origin of strawberry is uncertain: perhaps the runners "strewn" around the plant, or the straw it's grown on.
 - Remove runners so the plant puts its energy into fruit, or let them root in a pot for new plants.
 - Plants crop less as they age; renew them every 2–3 years from runners.
 - A straw mulch keeps the fruit clean, dry and off the soil.

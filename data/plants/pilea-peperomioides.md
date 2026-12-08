@@ -20,7 +20,7 @@ acquired: null
 photos:
   - { file: photos/pilea-peperomioides-ref.jpg, kind: reference, author: Husky, license: CC0, licenseUrl: "http://creativecommons.org/publicdomain/zero/1.0/deed.en", source: "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Chinese_money_plant.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Pilea peperomioides
@@ -38,6 +38,7 @@ Regar quan la meitat superior del substrat estigui seca. A l'hivern, cada 10–1
 
 ### Peculiaritats
 
+- Es diu planta xinesa dels diners perquè ve de la Xina i les fulles rodones semblen monedes. Pilea ve del llatí pileus, un barret de feltre, per la forma d'una part de la flor que cobreix el fruit, i peperomioides vol dir "semblant a la Peperomia". En anglès també en diuen pancake plant (planta crep) o UFO plant (ovni), per la forma de les fulles, i missionary plant, pel missioner noruec que la va portar a Europa.
 - Coneguda com la "planta per compartir": els fillols es regalen entre amics, i així es va escampar per Europa.
 - Un missioner noruec, Agnar Espegren, la va portar de la Xina a Noruega el 1946; durant dècades es va cultivar a Europa sense que els botànics sabessin quina espècie era.
 - S'inclina cap a la llum; cal girar el test cada setmana perquè creixi recta.
@@ -54,6 +55,7 @@ Regar cuando la mitad superior del sustrato esté seca. En invierno, cada 10–1
 
 ### Peculiaridades
 
+- Se llama planta china del dinero porque viene de China y sus hojas redondas parecen monedas. Pilea viene del latín pileus, un gorro de fieltro, por la forma de una parte de la flor que cubre el fruto, y peperomioides significa "parecida a la Peperomia". En inglés también la llaman pancake plant (planta tortita) o UFO plant (ovni), por la forma de las hojas, y missionary plant, por el misionero noruego que la llevó a Europa.
 - Conocida como la "planta para compartir": los hijuelos se regalan entre amigos, y así se extendió por Europa.
 - Un misionero noruego, Agnar Espegren, la llevó de China a Noruega en 1946; durante décadas se cultivó en Europa sin que los botánicos supieran qué especie era.
 - Se inclina hacia la luz; hay que girar la maceta cada semana para que crezca recta.
@@ -70,6 +72,7 @@ Water when the top half of the soil is dry. In winter, every 10–14 days. Droop
 
 ### Peculiarities
 
+- It's called Chinese money plant because it comes from China and its round leaves look like coins; pancake plant and UFO plant also come from the leaf shape, and missionary plant from the Norwegian missionary who brought it to Europe. Pilea comes from the Latin pileus, a felt cap, for the shape of a part of the flower that covers the fruit, and peperomioides means "resembling a Peperomia".
 - Known as the "pass-it-on plant": pups are given away to friends, which is how it spread across Europe.
 - A Norwegian missionary, Agnar Espegren, brought it from China to Norway in 1946; for decades it was grown in Europe without botanists knowing what species it was.
 - Leans towards the light; rotate the pot weekly so it grows straight.

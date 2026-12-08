@@ -18,7 +18,7 @@ acquired: null
 photos:
   - { file: photos/ocimum-basilicum-ref.jpg, kind: reference, author: David J. Stang, license: CC BY-SA 4.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Ocimum basilicum
@@ -36,6 +36,7 @@ Mantenir el substrat humit però no entollat. En test a l'estiu, cada 1–2 dies
 
 ### Peculiaritats
 
+- Alfàbrega i el castellà albahaca vénen de l'àrab al-ḥabaqa, el nom de la planta a al-Àndalus. Basilicum, d'on vénen l'anglès basil i l'italià basilico, ve del grec basilikón, "reial": era l'herba dels reis. Ocimum ve del grec ōkimon, relacionat amb ozein, "fer olor", pel seu aroma.
 - És anual i molt sensible al fred: mor amb les primeres nits per sota de 10 °C.
 - Pinçar les puntes i treure les espigues de flor perquè faci més fulles i no s'amargui.
 - Collir les fulles de dalt cap avall, tallant just per sobre d'un parell de fulles.
@@ -52,6 +53,7 @@ Mantener el sustrato húmedo pero sin encharcar. En maceta en verano, cada 1–2
 
 ### Peculiaridades
 
+- Albahaca y el catalán alfàbrega vienen del árabe al-ḥabaqa, el nombre de la planta en al-Ándalus. Basilicum, de donde salen el inglés basil y el italiano basilico, viene del griego basilikón, "real": era la hierba de los reyes. Ocimum viene del griego ōkimon, relacionado con ozein, "oler", por su aroma.
 - Es anual y muy sensible al frío: muere con las primeras noches por debajo de 10 °C.
 - Pinzar las puntas y quitar las espigas de flor para que dé más hojas y no amargue.
 - Cosechar las hojas de arriba abajo, cortando justo por encima de un par de hojas.
@@ -68,6 +70,7 @@ Keep the soil moist but not soggy. In a pot in summer, every 1–2 days; water a
 
 ### Peculiarities
 
+- Basil and basilicum come from the Greek basilikón, "royal": the herb of kings. The Spanish albahaca and Catalan alfàbrega come from the Arabic al-ḥabaqa, the plant's name in al-Andalus. Ocimum comes from the Greek ōkimon, related to ozein, "to smell", for its scent.
 - It's an annual and very cold-sensitive: it dies with the first nights below 10 °C.
 - Pinch the tips and remove flower spikes so it keeps making leaves and doesn't turn bitter.
 - Harvest from the top down, cutting just above a pair of leaves.

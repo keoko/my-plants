@@ -37,6 +37,7 @@ En test de bonsai el substrat s'asseca de pressa: a l'estiu pot caldre regar cad
 
 ### Peculiaritats
 
+- Llentiscle ve del llatí lentiscus, probablement de lentus, "enganxós" o "flexible", per la resina. Pistacia és el mateix gènere que el pistatxer. L'anglès mastic tree ve del grec mastichein, "mastegar", perquè la resina es mastegava com un xiclet; d'aquí també la paraula mastegar.
 - És una planta d'exterior: necessita sol directe i el fred suau de l'hivern; a l'interior s'afebleix.
 - Rebrota fins i tot de la fusta vella, així que tolera podes fortes per donar forma al tronc i les branques.
 - Com a prebonsai, convé deixar-lo créixer lliure en un test més gran perquè engreixi el tronc abans de passar-lo a una safata de bonsai.
@@ -53,6 +54,7 @@ En maceta de bonsái el sustrato se seca rápido: en verano puede hacer falta re
 
 ### Peculiaridades
 
+- Lentisco viene del latín lentiscus, probablemente de lentus, "pegajoso" o "flexible", por su resina. Pistacia es el mismo género que el pistachero. El inglés mastic tree viene del griego mastichein, "masticar", porque su resina se masticaba como un chicle; de ahí también la palabra masticar.
 - Es una planta de exterior: necesita sol directo y el frío suave del invierno; en interior se debilita.
 - Rebrota incluso de la madera vieja, así que tolera podas fuertes para dar forma al tronco y las ramas.
 - Como prebonsái, conviene dejarlo crecer libre en una maceta más grande para que engorde el tronco antes de pasarlo a una bandeja de bonsái.
@@ -69,6 +71,7 @@ In a bonsai pot the soil dries quickly: in summer it may need water daily or eve
 
 ### Peculiarities
 
+- Mastic comes from the Greek mastichein, "to chew", because its resin was chewed like gum; the word masticate shares the same root. Lentiscus probably comes from the Latin lentus, "sticky" or "pliant", for its resin, and Pistacia is the same genus as the pistachio tree.
 - It's an outdoor plant: it needs direct sun and a mild winter chill; indoors it weakens.
 - It resprouts even from old wood, so it tolerates hard pruning to shape the trunk and branches.
 - As a prebonsai, let it grow freely in a larger pot to thicken the trunk before moving it to a bonsai tray.

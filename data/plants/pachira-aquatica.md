@@ -39,6 +39,7 @@ Regar a fons quan els 5 cm superiors del substrat estiguin secs, i deixar escór
 
 ### Peculiaritats
 
+- Es diu arbre dels diners perquè a Taiwan, als anys 80, es va començar a vendre amb diversos troncs trenats com a planta de la sort del feng shui: es diu que atreu la prosperitat i que el trenat "atrapa" la fortuna. Pachira ve d'un nom indígena de la Guaiana, i aquatica fa referència a què creix en zones pantanoses i vores de rius, igual que el nom mexicà zapote de agua.
 - Els troncs trenats són una pràctica comercial nascuda a Taiwan als anys 80; al feng shui es considera que porta prosperitat.
 - Deixa caure fulles quan la canvies de lloc o té corrents d'aire: cal tenir paciència, normalment es recupera.
 - S'inclina cap a la llum; convé girar el test de tant en tant.
@@ -54,6 +55,7 @@ Regar a fondo cuando los 5 cm superiores del sustrato estén secos y dejar escur
 
 ### Peculiaridades
 
+- Se llama árbol del dinero porque en Taiwán, en los años 80, empezó a venderse con varios troncos trenzados como planta de la suerte del feng shui: se dice que atrae la prosperidad y que el trenzado "atrapa" la fortuna. Pachira viene de un nombre indígena de la Guayana, y aquatica alude a que crece en zonas pantanosas y orillas de ríos, igual que el nombre mexicano zapote de agua.
 - Los troncos trenzados son una práctica comercial nacida en Taiwán en los años 80; en el feng shui se considera que atrae la prosperidad.
 - Suelta hojas cuando se cambia de sitio o hay corrientes de aire: hay que tener paciencia, normalmente se recupera.
 - Se inclina hacia la luz; conviene girar la maceta de vez en cuando.
@@ -69,6 +71,7 @@ Water thoroughly when the top 5 cm of soil is dry and let it drain well. In wint
 
 ### Peculiarities
 
+- It's called money tree because in 1980s Taiwan it began to be sold with braided trunks as a feng shui lucky plant: it's said to attract prosperity, with the braid "locking in" good fortune. Pachira comes from an indigenous name from the Guianas, and aquatica refers to its home in swamps and riverbanks, as does the Mexican name zapote de agua ("water sapote").
 - Braided trunks are a commercial practice that started in Taiwan in the 1980s; in feng shui it is said to bring prosperity.
 - Drops leaves when moved or exposed to drafts: be patient, it usually recovers.
 - Leans towards the light; rotate the pot now and then.

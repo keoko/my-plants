@@ -19,7 +19,7 @@ acquired: null
 photos:
   - { file: photos/lavandula-angustifolia-ref.jpg, kind: reference, author: Steffen Bauer (www.saatpilot.de), license: CC BY 4.0, licenseUrl: "https://creativecommons.org/licenses/by/4.0", source: "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_(English_lavender)_(SaatPilot).jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Lavandula angustifolia
@@ -37,6 +37,7 @@ Regar només quan el substrat estigui sec. En test a l'estiu, cada 7–14 dies; 
 
 ### Peculiaritats
 
+- Lavanda ve probablement del llatí lavare, "rentar", perquè s'usava per perfumar l'aigua del bany i la roba. Espígol i el castellà espliego vénen del llatí spica, "espiga", per la forma de les inflorescències, i angustifolia vol dir "de fulla estreta".
 - En català també es coneix com a espígol, el nom tradicional.
 - Podar-la després de la floració, escurçant-la un terç, perquè no es faci llenyosa; no tallar la fusta vella.
 - Les flors es poden assecar penjant-les cap per avall per fer bossetes per a l'armari.
@@ -53,6 +54,7 @@ Regar solo cuando el sustrato esté seco. En maceta en verano, cada 7–14 días
 
 ### Peculiaridades
 
+- Lavanda viene probablemente del latín lavare, "lavar", porque se usaba para perfumar el agua del baño y la ropa. Espliego y el catalán espígol vienen del latín spica, "espiga", por la forma de sus inflorescencias, y angustifolia significa "de hoja estrecha".
 - En España también se conoce como espliego, su nombre tradicional.
 - Podarla después de la floración, acortándola un tercio, para que no se vuelva leñosa; no cortar la madera vieja.
 - Las flores se pueden secar colgándolas boca abajo para hacer saquitos para el armario.
@@ -69,6 +71,7 @@ Water only when the soil is dry. In a pot in summer, every 7–14 days; in winte
 
 ### Peculiarities
 
+- Lavender probably comes from the Latin lavare, "to wash", because it was used to scent bathwater and laundry. The Spanish espliego and Catalan espígol come from the Latin spica, "spike", for the shape of its flower heads, and angustifolia means "narrow-leaved".
 - In Catalan it's also called espígol, and in Spanish espliego, its traditional names.
 - Prune it after flowering by about a third to stop it getting woody; don't cut into old wood.
 - The flowers can be dried by hanging them upside down, for wardrobe sachets.

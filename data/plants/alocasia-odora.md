@@ -38,6 +38,7 @@ Mantenir el substrat lleugerament humit però mai entollat; regar quan els 3–5
 
 ### Peculiaritats
 
+- Es diu orella d'elefant per les fulles enormes, que recorden les orelles d'un elefant. Alocasia vol dir "no Colocasia" (a- + Colocasia), un nom creat per separar-la del seu parent el taro, i odora és "perfumada" en llatí, per les flors.
 - És una de les alocàsies més resistents: tolera millor l'aire sec i el fred suau que les alocàsies de fulla fosca.
 - El nom odora ve de la flor perfumada, que fa olor sobretot al vespre.
 - Amb humitat alta pot deixar anar gotes d'aigua per la punta de les fulles (gutació); és normal.
@@ -54,6 +55,7 @@ Mantener el sustrato ligeramente húmedo pero nunca encharcado; regar cuando los
 
 ### Peculiaridades
 
+- Se llama oreja de elefante por sus hojas enormes, que recuerdan las orejas de un elefante. Alocasia significa "no Colocasia" (a- + Colocasia), un nombre creado para separarla de su pariente el taro, y odora es "perfumada" en latín, por sus flores.
 - Es una de las alocasias más resistentes: tolera mejor el aire seco y el frío suave que las alocasias de hoja oscura.
 - El nombre odora viene de la flor perfumada, que huele sobre todo al anochecer.
 - Con humedad alta puede soltar gotas de agua por la punta de las hojas (gutación); es normal.
@@ -70,6 +72,7 @@ Keep the soil lightly moist but never soggy; water when the top 3–5 cm is dry.
 
 ### Peculiarities
 
+- It's called elephant ear for its huge leaves, which look like an elephant's ears. Alocasia means "not Colocasia" (a- + Colocasia), a name coined to set it apart from its relative taro, and odora is Latin for "fragrant", for its flowers.
 - One of the toughest alocasias: it copes with dry air and mild cold better than the dark-leaved alocasias.
 - The name odora comes from its scented flower, most fragrant in the evening.
 - In high humidity it may drip water from the leaf tips (guttation); that's normal.

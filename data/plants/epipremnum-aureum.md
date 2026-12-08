@@ -22,7 +22,7 @@ acquired: null
 photos:
   - { file: photos/epipremnum-aureum-ref.jpg, kind: reference, author: Mokkie, license: CC BY-SA 3.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", source: "https://commons.wikimedia.org/wiki/File:Money_Plant_(Epipremnum_aureum)_4.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Epipremnum aureum
@@ -40,6 +40,7 @@ Regar quan la meitat superior del substrat estigui seca, cada 7–10 dies. A l'h
 
 ### Peculiaritats
 
+- Es diu potus perquè abans es classificava com a Pothos aureus, i el nom del gènere es va quedar com a nom popular. Epipremnum ve del grec epi (sobre) i premnon (tronc), perquè s'enfila pels troncs dels arbres, i aureum és "daurat" en llatí, per les vetes grogues de les fulles. En anglès en diuen devil's ivy (heura del diable) perquè és gairebé impossible de matar, i al Brasil jiboia (boa), per les tiges llargues que serpentegen.
 - En anglès li diuen "heura del diable" perquè és gairebé impossible de matar i es manté verda fins i tot amb molt poca llum.
 - Els esqueixos arrelen fàcilment en un got d'aigua.
 - Les varietats molt jaspiades ('Marble Queen', 'N'Joy') necessiten més llum; amb poca llum perden el color.
@@ -57,6 +58,7 @@ Regar cuando la mitad superior del sustrato esté seca, cada 7–10 días. En in
 
 ### Peculiaridades
 
+- Se llama potus porque antes se clasificaba como Pothos aureus, y el nombre del género quedó como nombre común. Epipremnum viene del griego epi (sobre) y premnon (tronco), porque trepa por los troncos de los árboles, y aureum es "dorado" en latín, por las vetas amarillas de las hojas. En inglés la llaman devil's ivy (hiedra del diablo) porque es casi imposible de matar, y en Brasil jiboia (boa), por sus largos tallos que serpentean.
 - En inglés la llaman "hiedra del diablo" porque es casi imposible de matar y se mantiene verde incluso con muy poca luz.
 - Los esquejes enraízan fácilmente en un vaso de agua.
 - Las variedades muy jaspeadas ('Marble Queen', 'N'Joy') necesitan más luz; con poca luz pierden el color.
@@ -74,6 +76,7 @@ Water when the top half of the soil is dry, every 7–10 days. In winter, every 
 
 ### Peculiarities
 
+- It's called pothos because it used to be classified as Pothos aureus, and the old genus name stuck. Epipremnum comes from the Greek epi (upon) and premnon (tree trunk), because it climbs tree trunks, and aureum is Latin for "golden", for the yellow streaks on its leaves. It's called devil's ivy because it's nearly impossible to kill, and in Brazil jiboia (boa constrictor), for its long, snaking stems.
 - Called "devil's ivy" because it's nearly impossible to kill and stays green even in very low light.
 - Cuttings root easily in a glass of water.
 - Heavily variegated cultivars ('Marble Queen', 'N'Joy') need more light; in low light they lose their colour.

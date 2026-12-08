@@ -19,7 +19,7 @@ acquired: null
 photos:
   - { file: photos/dracaena-angolensis-ref.jpg, kind: reference, author: Mokkie, license: CC BY-SA 3.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", source: "https://commons.wikimedia.org/wiki/File:Sansevieria_cylindrica_flowers_7.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Dracaena angolensis
@@ -37,6 +37,7 @@ Regar només quan el substrat estigui completament sec, cada 2–3 setmanes. A l
 
 ### Peculiaritats
 
+- Es diu llança africana perquè les fulles cilíndriques, rígides i punxegudes semblen llances, i en anglès elephant's toothpick (escuradents d'elefant). Angolensis vol dir "d'Angola". Dracaena ve del grec drakaina, "dragona", pel drago (Dracaena draco), la resina vermella del qual s'anomena sang de drac.
 - Abans es classificava com a Sansevieria cylindrica; des del 2018 s'inclou dins el gènere Dracaena.
 - Sovint es ven amb les fulles joves trenades; les fulles noves que surtin ja no ho estaran.
 - Tolera poca llum i també una mica de sol directe.
@@ -53,6 +54,7 @@ Regar solo cuando el sustrato esté completamente seco, cada 2–3 semanas. En i
 
 ### Peculiaridades
 
+- Se llama lanza africana porque sus hojas cilíndricas, rígidas y puntiagudas parecen lanzas, y en inglés elephant's toothpick (palillo de elefante). Angolensis significa "de Angola". Dracaena viene del griego drakaina, "dragona", por el drago (Dracaena draco), cuya resina roja se llama sangre de drago.
 - Antes se clasificaba como Sansevieria cylindrica; desde 2018 se incluye en el género Dracaena.
 - A menudo se vende con las hojas jóvenes trenzadas; las hojas nuevas que salgan ya no lo estarán.
 - Tolera poca luz y también algo de sol directo.
@@ -69,6 +71,7 @@ Water only when the soil is completely dry, every 2–3 weeks. In winter, once a
 
 ### Peculiarities
 
+- It's called African spear because its stiff, pointed, cylindrical leaves look like spears, and elephant's toothpick for the same reason. Angolensis means "from Angola". Dracaena comes from the Greek drakaina, "female dragon", after the dragon tree (Dracaena draco), whose red resin is called dragon's blood.
 - Formerly classified as Sansevieria cylindrica; since 2018 it is included in the genus Dracaena.
 - Often sold with its young leaves braided; new leaves won't be braided.
 - Tolerates low light and also some direct sun.

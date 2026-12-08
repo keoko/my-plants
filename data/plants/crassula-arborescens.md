@@ -17,7 +17,7 @@ acquired: null
 photos:
   - { file: photos/crassula-arborescens-ref.jpg, kind: reference, author: JJ Harrison, license: CC BY-SA 2.5, licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5", source: "https://commons.wikimedia.org/wiki/File:Crassula_arborescens.jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Crassula arborescens
@@ -35,6 +35,7 @@ Regar a fons només quan el substrat estigui completament sec, cada 2–3 setman
 
 ### Peculiaritats
 
+- Es diu arbre de jade platejat perquè és parent de l'arbre de jade (Crassula ovata), de fulles carnoses i brillants que recorden aquesta pedra, però amb les fulles gris plata. En anglès en diuen silver dollar plant per les fulles rodones com monedes. Crassula ve del llatí crassus, "gruixut", per les fulles carnoses, i arborescens vol dir "en forma d'arbre".
 - La capa blanquinosa de les fulles la protegeix del sol; no s'ha de netejar ni tocar gaire.
 - Com més sol rep, més vermella es torna la vora de les fulles.
 - Creix més a poc a poc que l'arbre de jade comú (Crassula ovata).
@@ -51,6 +52,7 @@ Regar a fondo solo cuando el sustrato esté completamente seco, cada 2–3 seman
 
 ### Peculiaridades
 
+- Se llama árbol de jade plateado porque es pariente del árbol de jade (Crassula ovata), de hojas carnosas y brillantes que recuerdan esa piedra, pero con las hojas gris plata. En inglés la llaman silver dollar plant por las hojas redondas como monedas. Crassula viene del latín crassus, "grueso", por sus hojas carnosas, y arborescens significa "con forma de árbol".
 - La capa blanquecina de las hojas la protege del sol; no hay que limpiarla ni tocarla mucho.
 - Cuanto más sol recibe, más rojo se vuelve el borde de las hojas.
 - Crece más despacio que el árbol de jade común (Crassula ovata).
@@ -67,6 +69,7 @@ Water deeply only when the soil is completely dry, every 2–3 weeks. In winter,
 
 ### Peculiarities
 
+- It's called silver jade plant because it's a relative of the jade plant (Crassula ovata), whose glossy, fleshy leaves recall the stone, but with silver-grey leaves; silver dollar plant comes from its round, coin-like leaves. Crassula comes from the Latin crassus, "thick", for its fleshy leaves, and arborescens means "tree-like".
 - The whitish coating on the leaves protects it from the sun; don't wipe it or handle it much.
 - The more sun it gets, the redder the leaf edges become.
 - Grows more slowly than the common jade plant (Crassula ovata).

@@ -19,7 +19,7 @@ acquired: null
 photos:
   - { file: photos/salvia-rosmarinus-ref.jpg, kind: reference, author: Margalob, license: CC BY-SA 4.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0", source: "https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Salvia rosmarinus
@@ -37,6 +37,7 @@ Regar quan el substrat estigui sec. En test a l'estiu, cada 7–14 dies; a l'hiv
 
 ### Peculiaritats
 
+- Romaní, el castellà romero i l'anglès rosemary vénen del llatí ros marinus, "rosada del mar", perquè creix prop de la costa i les flors blavoses semblen gotes de rosada esquitxades pel mar. Salvia, el seu gènere des del 2017, ve del llatí salvare, "curar", pels seus usos medicinals.
 - Abans es classificava com a Rosmarinus officinalis; des del 2017 s'inclou dins el gènere Salvia.
 - Floreix en ple hivern, quan hi ha poques flors, i és molt important per a les abelles.
 - Els esqueixos de punta tendra arrelen fàcilment a la primavera.
@@ -53,6 +54,7 @@ Regar cuando el sustrato esté seco. En maceta en verano, cada 7–14 días; en 
 
 ### Peculiaridades
 
+- Romero, el catalán romaní y el inglés rosemary vienen del latín ros marinus, "rocío del mar", porque crece cerca de la costa y sus flores azuladas parecen gotas de rocío salpicadas por el mar. Salvia, su género desde 2017, viene del latín salvare, "curar", por sus usos medicinales.
 - Antes se clasificaba como Rosmarinus officinalis; desde 2017 se incluye en el género Salvia.
 - Florece en pleno invierno, cuando hay pocas flores, y es muy importante para las abejas.
 - Los esquejes de punta tierna enraízan fácilmente en primavera.
@@ -69,6 +71,7 @@ Water when the soil is dry. In a pot in summer, every 7–14 days; in winter, on
 
 ### Peculiarities
 
+- Rosemary, the Catalan romaní and the Spanish romero come from the Latin ros marinus, "dew of the sea", because it grows near the coast and its bluish flowers look like drops of sea-spray dew. Salvia, its genus since 2017, comes from the Latin salvare, "to heal", for its medicinal uses.
 - Formerly classified as Rosmarinus officinalis; since 2017 it is included in the genus Salvia.
 - It flowers in the middle of winter, when few flowers are around, making it important for bees.
 - Soft-tip cuttings root easily in spring.
