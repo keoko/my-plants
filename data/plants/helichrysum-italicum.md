@@ -18,7 +18,7 @@ acquired: null
 photos:
   - { file: photos/helichrysum-italicum-ref.jpg, kind: reference, author: Zubro, license: CC BY-SA 3.0, licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Helichrysum_italicum_(immortelle).JPG" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Helichrysum italicum
@@ -36,6 +36,7 @@ Regar només quan el substrat estigui sec. En test a l'estiu, cada 7–10 dies; 
 
 ### Peculiaritats
 
+- Es diu sempreviva perquè el que semblen pètals són bràctees seques i papiràcies que gairebé no tenen aigua: en assecar-se, les flors conserven la forma i el color durant mesos. D'aquí també els noms immortelle (francès) i everlasting (anglès); Helichrysum ve del grec helios (sol) i chrysos (or).
 - Tot i el nom anglès, no té res a veure amb el curri, que és una barreja d'espècies.
 - Unes quantes fulles poden perfumar arrossos, guisats o olives, però s'han de treure abans de servir perquè són amargues.
 - El seu oli essencial, molt valorat en cosmètica, s'obté sobretot a Còrsega i als Balcans.
@@ -52,6 +53,7 @@ Regar solo cuando el sustrato esté seco. En maceta en verano, cada 7–10 días
 
 ### Peculiaridades
 
+- Se llama siempreviva porque lo que parecen pétalos son brácteas secas y apergaminadas que casi no tienen agua: al secarse, las flores conservan la forma y el color durante meses. De ahí también los nombres immortelle (francés) y everlasting (inglés); Helichrysum viene del griego helios (sol) y chrysos (oro).
 - Pese al nombre inglés, no tiene nada que ver con el curry, que es una mezcla de especias.
 - Unas pocas hojas pueden perfumar arroces, guisos o aceitunas, pero hay que retirarlas antes de servir porque son amargas.
 - Su aceite esencial, muy valorado en cosmética, se obtiene sobre todo en Córcega y los Balcanes.
@@ -68,6 +70,7 @@ Water only when the soil is dry. In a pot in summer, every 7–10 days; in winte
 
 ### Peculiarities
 
+- It's called everlasting because what look like petals are dry, papery bracts with almost no water: when dried, the flowers keep their shape and colour for months. Hence also the names immortelle (French) and sempreviva/siempreviva (Catalan/Spanish); Helichrysum comes from the Greek helios (sun) and chrysos (gold).
 - Despite the English name, it has nothing to do with curry, which is a spice blend.
 - A few leaves can scent rice dishes, stews or olives, but remove them before serving as they're bitter.
 - Its essential oil, prized in cosmetics, comes mainly from Corsica and the Balkans.
