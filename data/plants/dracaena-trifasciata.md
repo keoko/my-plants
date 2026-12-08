@@ -21,7 +21,7 @@ acquired: null
 photos:
   - { file: photos/dracaena-trifasciata-ref.jpg, kind: reference, author: Mokkie, license: CC BY-SA 3.0, licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0", source: "https://commons.wikimedia.org/wiki/File:Snake_Plant_(Sansevieria_trifasciata_%27Laurentii%27).jpg" }
 createdAt: "2026-12-06T00:00:00.000Z"
-updatedAt: "2026-12-06T00:00:00.000Z"
+updatedAt: "2026-12-08T00:00:00.000Z"
 ---
 
 # Dracaena trifasciata
@@ -39,6 +39,7 @@ Regar només quan el substrat estigui completament sec, cada 2–3 setmanes. A l
 
 ### Peculiaritats
 
+- Es diu llengua de sogra per una broma popular: les fulles llargues, dures, punxegudes i de vora esmolada recorden la "llengua esmolada" que el tòpic atribueix a les sogres. El nom espasa de Sant Jordi ve de la forma d'espasa de les fulles (al Brasil es posa a l'entrada de casa com a protecció), i l'anglès snake plant, de les franges que recorden la pell d'una serp.
 - Abans es classificava com a Sansevieria trifasciata; des del 2017 s'inclou dins el gènere Dracaena.
 - Tolera molt poca llum, tot i que creix més ràpid amb llum indirecta intensa.
 - Fa la fotosíntesi CAM: obre els estomes de nit per perdre menys aigua.
@@ -55,6 +56,7 @@ Regar solo cuando el sustrato esté completamente seco, cada 2–3 semanas. En i
 
 ### Peculiaridades
 
+- Se llama lengua de suegra por una broma popular: las hojas largas, duras, puntiagudas y de borde afilado recuerdan la "lengua afilada" que el tópico atribuye a las suegras. El nombre espada de San Jorge viene de la forma de espada de las hojas (en Brasil se pone en la entrada de casa como protección), y el inglés snake plant, de las franjas que recuerdan la piel de una serpiente.
 - Antes se clasificaba como Sansevieria trifasciata; desde 2017 se incluye en el género Dracaena.
 - Tolera muy poca luz, aunque crece más rápido con luz indirecta intensa.
 - Hace la fotosíntesis CAM: abre los estomas de noche para perder menos agua.
@@ -71,6 +73,7 @@ Water only when the soil is completely dry, every 2–3 weeks. In winter, once a
 
 ### Peculiarities
 
+- It's called mother-in-law's tongue as a popular joke: the long, hard, pointed, sharp-edged leaves recall the "sharp tongue" stereotypically attributed to mothers-in-law. The name Saint George's sword comes from the sword-shaped leaves (in Brazil it's placed by the front door for protection), and snake plant from the bands that resemble snakeskin.
 - Formerly classified as Sansevieria trifasciata; since 2017 it is included in the genus Dracaena.
 - Tolerates very low light, though it grows faster in bright indirect light.
 - Uses CAM photosynthesis: it opens its pores at night to lose less water.
